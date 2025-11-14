@@ -1,0 +1,57 @@
+/*RAIZ */
+* {
+ margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+ 
+
+}
+
+header {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+
+header img{
+    width: 500px;
+    height: auto;
+    margin: 0 30px;
+}
+
+header ul{
+    display: flex;
+    list-style-type: none;
+}
+
+header ul li{
+    padding: 0 5px;
+}
+main{
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+    margin: 30px;
+    background-color: rgb(27, 151, 151);
+    border: 25px;
+
+    animation: rgb 5s infinite linear;
+}
+
+main .imagem img {
+    height: 380px;
+}
+
+main .texto{
+    padding: 50px;
+}
+
+@keyframes rgb {
+    0% {background-color: rgb(157, 255, 0);}
+    33% {background-color: lime;}
+    66%{background-color: blue;}
+    100%{background-color: aqua;}
+}
